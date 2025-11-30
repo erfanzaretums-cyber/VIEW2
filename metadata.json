@@ -1,0 +1,5 @@
+{
+  "name": "Kanoon Plan Viewer",
+  "description": "A standalone viewer and editor for AI-generated study plans. Features visual editing, subject selection, and professional PDF export.",
+  "requestFramePermissions": []
+}
